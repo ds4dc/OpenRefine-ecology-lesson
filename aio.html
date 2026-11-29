@@ -825,7 +825,7 @@ dataset.</li>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
   <h4 class="accordion-header" id="headingSolution1"> Show me the solution </h4>
 </button>
-<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
+<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
 <div class="accordion-body">
 <ol style="list-style-type: decimal">
 <li>For the column <code>year</code> do <code>Facet</code> &gt;
@@ -892,7 +892,7 @@ this exercise:</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
   <h4 class="accordion-header" id="headingSolution2"> Show me the solution </h4>
 </button>
-<div id="collapseSolution2" class="accordion-collapse collapse" data-bs-parent="#accordionSolution2" aria-labelledby="headingSolution2">
+<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
 <div class="accordion-body">
 <p>Displaying a <code>Numeric facet</code> of <code>year</code> shows a
 histogram of the number of entries per year. Notice that the data is
@@ -1592,7 +1592,7 @@ affecting the raw data.</li>
 </div>
 </section></section><section id="aio-06-reconciliation"><p>Content from <a href="06-reconciliation.html">Reconciliation of Values</a></p>
 <hr>
-<p>Last updated on 2026-10-22 |
+<p>Last updated on 2026-11-29 |
 
         <a href="https://github.com/datacarpentry/OpenRefine-ecology-lesson/edit/main/episodes/06-reconciliation.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <div class="text-end">
@@ -1647,11 +1647,11 @@ reconciliation services for scientific names.</p>
 </section><section><h2 class="section-heading" id="reconcile-scientific-names-with-ipni-via-checklistbank">Reconcile scientific names with IPNI via ChecklistBank<a class="anchor" aria-label="anchor" href="#reconcile-scientific-names-with-ipni-via-checklistbank"></a>
 </h2>
 <hr class="half-width">
-<p>Catalog of Life / ChecklistBank is a GBIF-related infrastructure for
-sharing nomenclatural and taxonomic data. It provides matching functions
-between datasets, and as one of the datasets that it holds is the
-International Plant Names Index, we can look up scientific names again
-IPNI using this service.</p>
+<p>Catalogue of Life / ChecklistBank is a GBIF-related infrastructure
+for sharing nomenclatural and taxonomic data. It provides matching
+functions between datasets, and as one of the datasets that it holds is
+the International Plant Names Index, we can look up scientific names
+again IPNI using this service.</p>
 <ol style="list-style-type: decimal">
 <li><p>In the <code>species_binomial</code> column use the dropdown menu
 to choose ‘Reconcile-&gt;Start Reconciling’</p></li>
@@ -1672,8 +1672,9 @@ enter:
 </ul>
 <ol start="3" style="list-style-type: decimal">
 <li><p>You should now see a heading in the list on the left hand side of
-the Reconciliation dialogue called “Catalog of Life dataset
-2006”</p></li>
+the Reconciliation dialogue called “Catalog of Life dataset 2006” (Note
+that 2006 is the numeric identifier for the dataset in checklist bank,
+it does not mean that the IPNI data is 20 years old!)</p></li>
 <li><p>Click on this to choose to use this reconciliation
 service</p></li>
 <li><p>In the middle box in the reconciliation dialogue you may get
@@ -1741,7 +1742,7 @@ has suggested incorrectly (the genus Decaspermum).</p>
 <figure><img src="fig/or362-reconcile-result.png" alt="Reconciliation results for an incorrectly spelled name" class="figure mx-auto d-block"></figure><p>There is a “search” option for us to find the correct record
 manually:</p>
 <figure><img src="fig/or362-reconcile-search.png" alt="Reconciliation search results" class="figure mx-auto d-block"></figure><p>Continue through the species names either selecting the suggested
-name or searchoing for the correct one.</p>
+name or searching for the correct one.</p>
 <p>There are two things that reconciliation can do for you. Firstly it
 gets a standard form of the name or label for the entity. Secondly it
 gets an ID for the entity - in this case a numeric id for the scientific
@@ -1772,7 +1773,7 @@ data</li>
 </div>
 </section></section><section id="aio-07-looking-up-data"><p>Content from <a href="07-looking-up-data.html">Looking Up Data</a></p>
 <hr>
-<p>Last updated on 2026-10-21 |
+<p>Last updated on 2026-11-29 |
 
         <a href="https://github.com/datacarpentry/OpenRefine-ecology-lesson/edit/main/episodes/07-looking-up-data.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <div class="text-end">
@@ -1799,9 +1800,10 @@ datasets</li>
 <div class="inner bordered">
 <h3 class="card-title">Objectives</h3>
 <ul>
-<li>Use URLs to fetch data from the web based on columns in an
-OpenRefine project</li>
-<li>Add columns to parse JSON data returned by web services</li>
+<li>Use URLs to fetch structured data (usually JSON) from the web based
+on columns in an OpenRefine project</li>
+<li>Add columns to hold information extracted from JSON data returned by
+web services</li>
 </ul>
 </div>
 </div>
@@ -1881,7 +1883,7 @@ percentage of the proportion of rows of data successfully being fetched.
 Wait for this to complete.</p>
 <p>At this point you should have a new column containing a long text
 string in a format called ‘JSON’ (this stands for JavaScript Object
-Notation, although very rarely spelt out in full). The results should
+Notation, although very rarely spelled out in full). The results should
 look like this figure:</p>
 <figure><img src="fig/or372-fetch-gbifjson.png" alt="Example of the results of fetching data from Bionomia" class="figure mx-auto d-block"></figure><p>OpenRefine has a function for extracting data from JSON (sometimes
 referred to as ‘parsing’ the JSON). The <code>parseJson()</code>
@@ -1928,7 +1930,7 @@ duplicate specimens in the dataset?</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
   <h4 class="accordion-header" id="headingSolution1"> Show me the solution </h4>
 </button>
-<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
+<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
 <div class="accordion-body">
 <p>We can make a new column (<code>rb_name_num_year</code>) by joining
 <code>recordedBy_first_family</code>, <code>recordNumber</code> and
@@ -2346,8 +2348,8 @@ OpenRefine</li>
   "url": "https://datacarpentry.github.io/OpenRefine-ecology-lesson/aio.html",
   "identifier": "https://datacarpentry.github.io/OpenRefine-ecology-lesson/aio.html",
   "dateCreated": "2015-04-04",
-  "dateModified": "2026-11-24",
-  "datePublished": "2026-11-24"
+  "dateModified": "2026-11-29",
+  "datePublished": "2026-11-29"
 }
 
   </script><script>
