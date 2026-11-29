@@ -6,8 +6,8 @@ exercises: 0
 
 ::::::::::::::::::::::::::::::::::::::: objectives
 
-- Use URLs to fetch data from the web based on columns in an OpenRefine project
-- Add columns to parse JSON data returned by web services
+- Use URLs to fetch structured data (usually JSON) from the web based on columns in an OpenRefine project
+- Add columns to hold information extracted from JSON data returned by web services
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -61,7 +61,7 @@ The syntax for requesting a team name parse from Bionomia is `https://api.bionom
 
 You should see a message at the top on the OpenRefine screen indicating it is fetching some data, with progress showing the percentage of the proportion of rows of data successfully being fetched. Wait for this to complete.
 
-At this point you should have a new column containing a long text string in a format called 'JSON' (this stands for JavaScript Object Notation, although very rarely spelt out in full). The results should look like this figure:
+At this point you should have a new column containing a long text string in a format called 'JSON' (this stands for JavaScript Object Notation, although very rarely spelled out in full). The results should look like this figure:
 
 ![](fig/or372-fetch-gbifjson.png){alt='Example of the results of fetching data from Bionomia'}
 
