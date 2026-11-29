@@ -28,7 +28,7 @@ There are a few services where you can find an OpenRefine Reconciliation option 
 
 ## Reconcile scientific names with IPNI via ChecklistBank
 
-Catalog of Life / ChecklistBank is a GBIF-related infrastructure for sharing nomenclatural and taxonomic data. It provides matching functions between datasets, and as one of the datasets that it holds is the International Plant Names Index, we can look up scientific names again IPNI using this service.
+Catalogue of Life / ChecklistBank is a GBIF-related infrastructure for sharing nomenclatural and taxonomic data. It provides matching functions between datasets, and as one of the datasets that it holds is the International Plant Names Index, we can look up scientific names again IPNI using this service.
 
 1. In the `species_binomial` column use the dropdown menu to choose 'Reconcile->Start Reconciling'
 
@@ -38,7 +38,7 @@ Catalog of Life / ChecklistBank is a GBIF-related infrastructure for sharing nom
     - `https://api.checklistbank.org/dataset/2006/reconcile`
       ![](fig/or362-reconcile-add.png){alt='Prompt to add a service URL for reconciliation'}
 
-3. You should now see a heading in the list on the left hand side of the Reconciliation dialogue called "Catalog of Life dataset 2006"
+3. You should now see a heading in the list on the left hand side of the Reconciliation dialogue called "Catalog of Life dataset 2006" (Note that 2006 is the numeric identifier for the dataset in checklist bank, it does not mean that the IPNI data is 20 years old!)
 
 4. Click on this to choose to use this reconciliation service
 
@@ -89,7 +89,7 @@ There is a "search" option for us to find the correct record manually:
 
   ![](fig/or362-reconcile-search.png){alt='Reconciliation search results'}
 
-Continue through the species names either selecting the suggested name or searchoing for the correct one.
+Continue through the species names either selecting the suggested name or searching for the correct one.
 
 
 There are two things that reconciliation can do for you. Firstly it gets a standard form of the name or label for the entity. Secondly it gets an ID for the entity - in this case a numeric id for the scientific name in IPNI. This is hidden in the default view, but can be extracted:
